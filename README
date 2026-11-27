@@ -1,0 +1,7 @@
+pend. pub release
+
+
+ambrosia is a clientside implant/payload that is loaded after xss, typically used in part of an exploit chain for triviality. it allows for remote javascript loading, live phishing/SE modules, dns rebinding to access internal services, permission coercing, a telegream c2 and more, all without the typical expense of exposing your own infra
+
+
+just polishing up old code before pubrel
